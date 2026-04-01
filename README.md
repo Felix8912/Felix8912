@@ -1,25 +1,26 @@
 # Felix Biju
 
-🎓 Electronics and Computer Engineering Student
-🔧 Building Embedded Systems, FPGA Designs, and Edge AI Applications
+Electronics and Computer Engineering Student
+Specializing in Embedded Systems, FPGA Design, and Edge AI
 
 ---
 
-## 🚀 About Me
+## Profile
 
-I design and build real-time embedded systems integrating hardware and intelligent software.
-My work focuses on IoT systems, FPGA-based design, and edge AI applications with practical deployment.
+Engineering student with hands-on experience in embedded systems and FPGA-based design.
+Developed real-time applications involving sensor interfacing, IoT integration, and on-device AI processing.
+Focused on building efficient and scalable hardware-integrated solutions.
 
 ---
 
-## 🔗 Connect With Me
+## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/felixbiju25)
 [![Email](https://img.shields.io/badge/Email-red?style=for-the-badge\&logo=gmail)](mailto:felixbiju10@gmail.com)
 
 ---
 
-## 🧠 Technical Expertise
+## Technical Expertise
 
 ### Languages
 
@@ -50,33 +51,46 @@ My work focuses on IoT systems, FPGA-based design, and edge AI applications with
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
-🕶 **AI Glasses for Visually Impaired** — Edge AI system for real-time text-to-speech
-📡 **Smart Attendance System** — IoT-based attendance using ESP32 & RFID
-🌱 **Plant Disease Detection** — YOLO-based detection on Raspberry Pi
+### AI Glasses for Visually Impaired
+
+Edge AI system for real-time text-to-speech using OCR and offline processing
+🔗 https://github.com/Felix8912/YOUR-REPO-NAME
 
 ---
 
-## 📊 GitHub Stats
+### Smart Attendance System (ESP32 + RFID)
+
+IoT-based attendance system with real-time logging and cloud integration
+🔗 https://github.com/Felix8912/YOUR-REPO-NAME
+
+---
+
+### Plant Disease Detection (YOLO + Raspberry Pi)
+
+Real-time plant disease detection system optimized for edge deployment
+🔗 https://github.com/Felix8912/YOUR-REPO-NAME
+
+---
+
+## GitHub Overview
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Felix8912\&show_icons=true)
 
 ---
 
-## 🎯 What I Build
+## Focus Areas
 
 * Embedded systems with real-time constraints
-* IoT applications with cloud integration
-* FPGA-based digital systems
-* Edge AI solutions for real-world problems
+* IoT systems with cloud connectivity
+* FPGA-based digital design
+* Edge AI applications
 
 ---
 
-## 🤝 Open to Opportunities
+## Availability
 
-Interested in internships in Embedded Systems, FPGA, and Edge AI
+Open to internship opportunities in Embedded Systems, FPGA, and Edge AI
 
 ---
-
-💙 Keep Building. Keep Innovating.
