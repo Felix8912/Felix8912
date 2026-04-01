@@ -1,78 +1,82 @@
 # Felix Biju
 
-Electronics and Computer Engineering Student specializing in Embedded Systems, FPGA Design, and Edge AI
+🎓 Electronics and Computer Engineering Student
+🔧 Building Embedded Systems, FPGA Designs, and Edge AI Applications
 
 ---
 
-## Profile
+## 🚀 About Me
 
-Engineering student with hands-on experience in embedded systems and FPGA-based design. 
-Developed real-time applications involving IoT integration, sensor interfacing, and on-device AI processing. 
-Focused on building efficient, hardware-integrated intelligent systems.
-
----
-
-## Technical Skills
-
-**Programming:**
-C, Embedded C, Python , SQL
-
-**Embedded & IoT:**
-Arduino, ESP32, ESP8266, Sensor Interfacing,Raspberry Pi, IoT System Development
-
-**FPGA & Digital Design:**
-Verilog, FSM Design, Spartan-6, Artix-7
-
-**Communication Protocols:**
-UART, I2C, SPI
-
-**Tools:**
-Xilinx Vivado, ModelSim, Arduino IDE, Proteus, Git, VS Code
+I design and build real-time embedded systems integrating hardware and intelligent software.
+My work focuses on IoT systems, FPGA-based design, and edge AI applications with practical deployment.
 
 ---
 
-## Experience
+## 🔗 Connect With Me
 
-**FPGA Internship — IEEE SSCS Kerala Chapter**
-*June 2025*
-
-* Designed, simulated, and implemented digital systems using Xilinx Vivado
-* Developed an FSM-based elevator controller and validated on FPGA hardware
-* Executed complete FPGA workflow: design → simulation → synthesis → hardware testing
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/felixbiju25)
+[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge\&logo=gmail)](mailto:felixbiju10@gmail.com)
 
 ---
 
-## Projects
+## 🧠 Technical Expertise
 
-**Smart Attendance System (ESP32 + RFID)**
+### Languages
 
-* Built an IoT-based attendance system with real-time logging
-* Integrated RFID authentication, NTP time sync, and cloud storage
+![C](https://img.shields.io/badge/C-blue?style=for-the-badge\&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=c%2B%2B)
+![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge\&logo=python)
+![Verilog](https://img.shields.io/badge/Verilog-black?style=for-the-badge)
 
-**AI Glasses for Visually Impaired**
+### Embedded Systems & IoT
 
-* Developed an edge AI system for real-time text-to-speech
-* Implemented OCR (Tesseract) and offline speech synthesis (eSpeak)
+![ESP32](https://img.shields.io/badge/ESP32-grey?style=for-the-badge)
+![ESP8266](https://img.shields.io/badge/ESP8266-red?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/Arduino-teal?style=for-the-badge\&logo=arduino)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-red?style=for-the-badge\&logo=raspberrypi)
 
-**Plant Disease Detection (YOLO + Raspberry Pi)**
+### FPGA & Digital Design
 
-* Built a real-time detection system using YOLO on edge device
-* Optimized model for efficient on-device inference
+![FPGA](https://img.shields.io/badge/FPGA-blue?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/Vivado-darkblue?style=for-the-badge)
+![ModelSim](https://img.shields.io/badge/ModelSim-orange?style=for-the-badge)
+
+### Tools & Environment
+
+![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge\&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-blue?style=for-the-badge\&logo=visualstudiocode)
+![Linux](https://img.shields.io/badge/Linux-yellow?style=for-the-badge\&logo=linux)
 
 ---
 
-## GitHub Overview
+## 🚀 Featured Projects
+
+🕶 **AI Glasses for Visually Impaired** — Edge AI system for real-time text-to-speech
+📡 **Smart Attendance System** — IoT-based attendance using ESP32 & RFID
+🌱 **Plant Disease Detection** — YOLO-based detection on Raspberry Pi
+
+---
+
+## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Felix8912\&show_icons=true)
 
 ---
 
-## Contact
+## 🎯 What I Build
 
-Email: [felixbiju10@gmail.com](mailto:felixbiju10@gmail.com)
-LinkedIn: https://linkedin.com/in/felixbiju25
+* Embedded systems with real-time constraints
+* IoT applications with cloud integration
+* FPGA-based digital systems
+* Edge AI solutions for real-world problems
 
 ---
 
-Open to internship opportunities in Embedded Systems, FPGA, and Edge AI
+## 🤝 Open to Opportunities
 
+Interested in internships in Embedded Systems, FPGA, and Edge AI
+
+---
+
+💙 Keep Building. Keep Innovating.
